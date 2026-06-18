@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/styles.css">
   <!-- ===================== ACA TU LINK CSS ===================== -->
   <title>TAWENO SUSHI</title>
 </head>
@@ -15,56 +16,90 @@
 <body>
 
   <!-- ===================== INICIO HEADER ===================== -->
+  <header class="contenedor">
+    <nav class="navbar">
+      <a href="#" class="texto-principal">TAWENO SUSHI</a>
+      <ul class="navbar-items">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Menú</a></li>
+        <li><a href="#">Sobre nosotros</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+      <a href="#" type="button" class="reserva">Reservar</a>
+    </nav>
 
-  <nav>
-    <a href="#">TAWENO SUSHI</a>
-    <ul>
-      <li><a href="#">Inicio</a></li>
-      <li><a href="#">Menú</a></li>
-      <li><a href="#">Sobre nosotros</a></li>
-      <li><a href="#">Contacto</a></li>
-    </ul>
-    <a href="#">Reservar</a>
-  </nav>
+    <section class="hero">
+      <div>
+        <span class="pill">Sushi auténtico desde 2017</span>
+        <h1 class="titulo">Sabor japonés<br><span class="span-interior">en cada pieza</span></h1>
+        <p>Ingredientes frescos del día. Tradición y técnica en cada preparación. Dos locales en Chile.</p>
+        <div class="contenedor-botones">
+          <a type="button" class="primario" href="#">Ver menú completo</a>
+          <a type="button" class="secundario" href="#">Reservar mesa</a>
+        </div>
+      </div>
+    </section>
 
-  <span>Sushi auténtico desde 2017</span>
-  <h1>Sabor japonés<br><span>en cada pieza</span></h1>
-  <p>Ingredientes frescos del día. Tradición y técnica en cada preparación. Dos locales en Chile.</p>
-  <a href="#">Ver menú completo</a>
-  <a href="#">Reservar mesa</a>
+  </header>
 
   <!-- ===================== FIN HEADER ===================== -->
 
 
   <!-- ===================== INICIO NUESTRO MENÚ ===================== -->
 
-  <span>Selección del chef</span>
-  <h2>Nuestro menú</h2>
-  <a href="#">Ver todos los productos</a>
 
-  <img src="#" alt="Nigiri Salmón">
-  <h3>Nigiri Salmón</h3>
-  <p>Arroz con salmón fresco y wasabi.</p>
-  <span>$4.990</span>
-  <button type="button">+</button>
+  <main class="contenedor-main">
+    <article>
+      <section class="encabezado">
+        <span>Selección del chef</span>
+        <h2>Nuestro menú</h2>
+        <a href="#">Ver todos los productos</a>
+      </section>
 
-  <img src="#" alt="Roll Spicy Tuna">
-  <h3>Roll Spicy Tuna</h3>
-  <p>Atún, pepino, palta y sésamo.</p>
-  <span>$6.490</span>
-  <button type="button">+</button>
+      <section class="tarjetas">
+        <div class="tarjeta">
+          <img src="img/sushi1.jpg" alt="Nigiri Salmón">
+          <h3>Nigiri Salmón</h3>
+          <p>Arroz con salmón fresco y wasabi.</p>
+          <div class="pie">
+            <span>$4.990</span>
+            <button type="button">+</button>
+          </div>
+        </div>
 
-  <img src="#" alt="Tempura Roll">
-  <h3>Tempura Roll</h3>
-  <p>Camarón tempura y salsa teriyaki.</p>
-  <span>$6.990</span>
-  <button type="button">+</button>
+        <div class="tarjeta">
+          <img src="img/sushi2.jpg" alt="Roll Spicy Tuna">
+          <h3>Roll Spicy Tuna</h3>
+          <p>Atún, pepino, palta y sésamo.</p>
+          <div class="pie">
+            <span>$6.490</span>
+            <button type="button">+</button>
+          </div>
+        </div>
 
-  <img src="#" alt="Sashimi Mix">
-  <h3>Sashimi Mix</h3>
-  <p>12 piezas premium variadas.</p>
-  <span>$9.990</span>
-  <button type="button">+</button>
+        <div class="tarjeta">
+          <img src="img/sushi3.jpg" alt="Tempura Roll">
+          <h3>Tempura Roll</h3>
+          <p>Camarón tempura y salsa teriyaki.</p>
+          <div class="pie">
+            <span>$6.990</span>
+            <button type="button">+</button>
+          </div>
+        </div>
+
+        <div class="tarjeta">
+          <img src="img/sushi4.jpg" alt="Sashimi Mix">
+          <h3>Sashimi Mix</h3>
+          <p>12 piezas premium variadas.</p>
+          <div class="pie">
+            <span>$9.990</span>
+            <button type="button">+</button>
+          </div>
+        </div>
+      </section>
+    </article>
+
+  </main>
 
   <!-- ===================== FIN NUESTRO MENÚ ===================== -->
 
