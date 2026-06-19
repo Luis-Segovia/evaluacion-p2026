@@ -147,16 +147,21 @@ body {
   padding: 4.8rem 3.2rem;
 }
 
+
+/* NUESTRO MENU */
+
 .encabezado {
-  display: flex;align-items: flex-end;
+  display: flex;
+  align-items: flex-end;
   justify-content: space-between;
   margin-bottom: 2.8rem;
 }
 
 .encabezado span {
   color: #c0392b;
-  font-size: 1rem;
+  font-size: 1.3rem;
   margin-bottom: 0.6rem;
+  text-transform: uppercase;
 }
 
 .encabezado h2 {
@@ -182,10 +187,15 @@ body {
   background-color: #ffffff;
   border: 0.1rem solid #e0ddd5;
   border-radius: 1rem;
+  padding: 1.2rem;
+  justify-content: space-between;
+  align-items: stretch;
+  overflow: hidden;
+  margin: 0.5rem;
 }
 
 img {
-  height: 20rem;
+  height: 30rem;
   width: 100%;
   object-fit: cover;
 }
@@ -221,4 +231,379 @@ img {
   height: 2rem;
   border-radius: 0.5rem;
   border: none;
+  padding: 2rem;
+  padding-top: 0.2rem;
+  padding-bottom: 1.8rem ;
+  padding-right: 2.5rem;
+  padding-left: 1.5rem;
+}
+
+/* MAS VENDIDOS*/
+
+.mas-pedidos {
+  background-color: #f2f0eb;
+  padding: 4.8rem 3.2rem;
+  border-top: 0.1rem solid #e0ddd5;
+  border-bottom: 0.1rem solid #e0ddd5;
+
+  display: flex;
+  align-items: flex-start;
+}
+
+.mas-pedidos-intro {
+  flex-basis: 28rem;
+  flex-shrink: 0;
+  margin-right: 4.8rem;
+}
+
+.mas-pedidos-tag {
+  color: #c0392b;
+  font-size: 1rem;
+}
+
+.mas-pedidos-intro h2 {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.mas-pedidos-intro p {
+  font-size: 1.2rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+.mas-pedidos-lista {
+  flex: 1;
+}
+
+.mas-pedidos-lista ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.producto {
+  display: flex;
+  align-items: center;
+  padding: 1.2rem 0;
+  border-bottom: 0.1rem solid #e0ddd5;
+}
+
+.producto:last-child {
+  border-bottom: none;
+}
+
+.producto img {
+  width: 5.2rem;
+  height: 5.2rem;
+  object-fit: cover;
+  border-radius: 0.8rem;
+  margin-right: 1.4rem;
+}
+
+.producto-info {
+  display: flex;
+  flex: 1;
+  align-items: center;
+}
+
+.nombre {
+  font-size: 1.2rem;
+  font-weight: 500;
+  display: block;
+}
+
+.desc {
+  font-size: 1.1rem;
+  color: #555;
+  display: block;
+}
+
+.meta {
+  margin-left: auto;
+  text-align: right;
+}
+
+.precio {
+  color: #c0392b;
+  font-size: 1.3rem;
+  font-weight: 500;
+  display: block;
+}
+
+.conteo {
+  font-size: 1rem;
+  color: #555;
+}
+
+
+/* SOBRE NOSOTROS */
+
+.sobre-nosotros {
+  background-color: #ffffff;
+  padding: 4.8rem 3.2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sobre-nosotros__texto {
+  flex-basis: 45%;
+}
+
+.tag {
+  color: #c0392b;
+  font-size: 1rem;
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.sobre-nosotros__texto h2 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 1.6rem;
+}
+
+.sobre-nosotros__texto p {
+  font-size: 1.3rem;
+  color: #555555;
+  line-height: 1.8;
+  margin-bottom: 1.2rem;
+}
+
+.stats-panel {
+  flex-basis: 45%;
+  border: 0.1rem solid #e0ddd5;
+  border-radius: 1rem;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+
+.stat {
+  flex-basis: 33.33%;
+  background-color: #ffffff;
+  padding: 2rem 1.6rem;
+  text-align: center;
+
+  border-right: 0.1rem solid #e0ddd5;
+}
+
+.stat:last-child {
+  border-right: none;
+}
+
+.numero {
+  font-size: 2.4rem;
+  font-weight: bold;
+  color: #1a1a1a;
+  display: block;
+}
+
+.label {
+  font-size: 1.1rem;
+  color: #555555;
+  margin-top: 0.4rem;
+  display: block;
+}
+
+
+/* CONTACTO */
+
+.contacto {
+  background-color: #f2f0eb;
+  padding: 4.8rem 3.2rem;
+  border-top: 0.1rem solid #e0ddd5;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.contacto-info {
+  flex-basis: 40%;
+}
+
+.tag {
+  color: #c0392b;
+  font-size: 1rem;
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.contacto-info h2 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 1.6rem;
+}
+
+.contacto-info p {
+  font-size: 1.3rem;
+  color: #555555;
+  line-height: 1.8;
+  margin-bottom: 2.4rem;
+}
+
+.contacto-lista {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.contacto-lista li {
+  font-size: 1.2rem;
+  color: #555555;
+  margin-bottom: 1rem;
+}
+
+.contacto-lista li a {
+  color: #c0392b;
+  text-decoration: none;
+}
+
+.contacto-formulario {
+  flex-basis: 50%;
+  background-color: #ffffff;
+  border: 0.1rem solid #e0ddd5;
+  border-radius: 1rem;
+  padding: 2.4rem;
+}
+
+.contacto-formulario form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contacto-formulario label {
+  font-size: 1.1rem;
+  color: #555555;
+  margin-bottom: 0.4rem;
+}
+
+.contacto-formulario input,
+.contacto-formulario textarea {
+  background-color: #f9f8f5;
+  border: 0.1rem solid #e0ddd5;
+  border-radius: 0.6rem;
+  padding: 0.9rem 1.2rem;
+  font-size: 1.2rem;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.contacto-formulario button {
+  background-color: #c0392b;
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.6rem;
+  width: 100%;
+  margin-top: 0.4rem;
+}
+
+
+/* FOOTER */
+
+.footer {
+  background-color: #111111;
+  padding: 3.6rem 3.2rem 2rem;
+}
+
+/* Fila superior */
+.footer-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 2.8rem;
+}
+
+/* Columna marca */
+.footer-brand {
+  flex-basis: 35%;
+}
+
+.footer-brand h3 {
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1.2rem;
+}
+
+.footer-brand p {
+  color: #666666;
+  font-size: 1.1rem;
+  line-height: 1.9;
+}
+
+/* columnas normales */
+.footer-col {
+  flex-basis: 18%;
+}
+
+.footer-col h4 {
+  color: #999999;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+}
+
+/* listas */
+.footer-col ul,
+.redes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col li {
+  font-size: 1.1rem;
+  color: #666666;
+  line-height: 1.9;
+}
+
+.footer-col a {
+  color: #666666;
+  text-decoration: none;
+}
+
+/* barra inferior */
+.footer-bottom {
+  border-top: 0.1rem solid #222222;
+  padding-top: 1.6rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-bottom p {
+  font-size: 1rem;
+  color: #444444;
+}
+
+/* redes sociales */
+.redes {
+  display: flex;
+}
+
+.redes li {
+  margin-right: 1.6rem;
+}
+
+.redes li:last-child {
+  margin-right: 0;
+}
+
+.redes a {
+  font-size: 1rem;
+  color: #444444;
+  text-decoration: none;
 }
